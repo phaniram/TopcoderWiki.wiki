@@ -41,7 +41,7 @@ Click the “Save Statement” in the right part of panel
 
 Don’t forget to submit the problem again
 ## Publish the problem
-1.Logout and Login as “heffan/password”.
+1.Logout and Login as **_heffan/password_**.
 
 2.Click “Admin” -> “Pending Single Problems”, then select the problem and Click “View Problem”
 
@@ -52,7 +52,7 @@ Don’t forget to submit the problem again
 ![final_testing](https://cloud.githubusercontent.com/assets/231750/5619553/243d0598-9549-11e4-8785-4599fec2173d.PNG)
 
 ## Create problem solution
-1.Logout and Login as “sandking/password”.
+1.Logout and Login as **_sandking/password_**.
 
 2.View the same problem, go to “Solution” tab, and paste following code to the text area and click “compile”
 
@@ -75,7 +75,7 @@ Don’t forget to submit the problem again
 ![test_data](https://cloud.githubusercontent.com/assets/231750/5619559/24704840-9549-11e4-8c9b-a79348d16562.PNG)
 
 ## Test Java in mpsqas client
-1.Logout and Login as “lightspeed/password”.
+1.Logout and Login as **_lightspeed/password_**.
 
 2.Click “Problems” -> “Main Individual Problem Room”, then click “View Problem” button 
  
@@ -104,7 +104,7 @@ Don’t forget to submit the problem again
  
 ![test_data_java](https://cloud.githubusercontent.com/assets/231750/5619561/24732682-9549-11e4-8005-7b7bdab10160.PNG)
 
-5.You can reduce the values of “execution time limit” or “memory limit” as user “sandking/password”, and click “Save Statement”, you can first set Time limit = 1 Memory limit = default, and then Time limit = default and Memory limit = 12
+5.You can reduce the values of “execution time limit” or “memory limit” as user **_sandking/password_**, and click “Save Statement”, you can first set Time limit = 1 Memory limit = default, and then Time limit = default and Memory limit = 12
  
 ![definition_change_java](https://cloud.githubusercontent.com/assets/231750/5619550/2438972e-9549-11e4-8c7c-567a5de80411.PNG)
 
