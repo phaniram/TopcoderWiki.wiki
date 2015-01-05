@@ -20,13 +20,16 @@ Unless this is specifically necessary for your test, you can leave, Registration
 ![add_round](https://cloud.githubusercontent.com/assets/231750/5611713/e9ecf906-94ef-11e4-9da4-7d18c7abb5bd.png)
 
 5.Set the Segments as following, now we must set the value properly:
-Registration Start = {current_time} + 5 minues
-Registration Length = 5
-Coding Start = {current_time} +15 minues
-Coding Length = 15 minutes
-Intermission Length = 1 minutes
-Challenge Length = 5 minutes
+
+* Registration Start = {current_time} + 5 minutes
+* Registration Length = 5
+* Coding Start = {current_time} +15 minutes
+* Coding Length = 15 minutes
+* Intermission Length = 1 minutes
+* Challenge Length = 5 minutes
+
 You can adjust the above three a bit longer according to your situation
+
 Click “OK”
  
 ![round_segments](https://cloud.githubusercontent.com/assets/231750/5611714/e9eeab48-94ef-11e4-8190-d2bec18cd774.png)
@@ -63,20 +66,20 @@ Don’t close the admin client, it’s important
 
 ### b. Compile and test in arena client
 
-1. Run clients/ arena-client/arena.bat (or arena.sh).  login as “twight/password”, open another arena client and login as “Hung/password”, it is used for the challenge test.
+1.Run clients/ arena-client/arena.bat (or arena.sh).  login as “twight/password”, open another arena client and login as “Hung/password”, it is used for the challenge test.
 
  ![arena_client_login](https://cloud.githubusercontent.com/assets/231750/5611866/4ea38070-94f2-11e4-9640-e25531550170.png)
 
 
-2. If the channel tell us the Registration is now open, we can click “Register”: 
+2.If the channel tell us the Registration is now open, we can click “Register”: 
  
 ![contest_register](https://cloud.githubusercontent.com/assets/231750/5611865/4e970b92-94f2-11e4-8c61-8d6301f77d51.png)
 
 ![registration_success](https://cloud.githubusercontent.com/assets/231750/5611864/4e9600b2-94f2-11e4-9dbd-ce9bb8777073.png) 
 
-     Don’t forget to register contest as user “Hung” too
+Don’t forget to register contest as user “Hung” too
 
-3. Just wait about several minutes, the coding phase is start, we can open the problem and coding
+3.Just wait about several minutes, the coding phase is start, we can open the problem and coding
   
 ![enter_room](https://cloud.githubusercontent.com/assets/231750/5611862/4e93967e-94f2-11e4-80bb-cd9bca17c943.png)
 
@@ -84,11 +87,11 @@ If you have already Enter the room, you will see the following user interface
  
 ![room](https://cloud.githubusercontent.com/assets/231750/5611863/4e93ad30-94f2-11e4-8cc6-2b8eac22f109.png)
 
-4. Check the problem detail
+4.Check the problem detail
 
 ![problem_detail](https://cloud.githubusercontent.com/assets/231750/5611861/4e6814ea-94f2-11e4-95f5-88a76db9a8c7.png)
 
-5. User twight open “250” score problem, paste “test_files/Solution.java”, , Select language with “Java”, click “Compile” and “Test with Example 0”, Test with Example 0:
+5.User twight open “250” score problem, paste “test_files/Solution.java”, , Select language with “Java”, click “Compile” and “Test with Example 0”, Test with Example 0:
  
 ![test](https://cloud.githubusercontent.com/assets/231750/5611860/4e3564a0-94f2-11e4-834e-700720f76c9a.png)
 
