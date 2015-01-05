@@ -9,7 +9,7 @@
 ![create_problem](https://cloud.githubusercontent.com/assets/231750/5619549/24135626-9549-11e4-804c-4b6607fb8bb8.PNG)
 
 3.Input
-* “Class Name” as “TestProblem”
+* “Class Name” as “TestProb”
 * “Method Name” as “sum”
 * “Parameters” as “int A, int B”
 * “Returns” as “int”
