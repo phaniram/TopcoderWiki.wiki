@@ -2,11 +2,11 @@
 ## Create the SRM Problem
 1.Run mpsqas-client/mpsqas.bat (or mpsqas.sh). Uncheck “Use SSL”, login as **_sandking/password_**
 
-![mpsqas_client_login](https://cloud.githubusercontent.com/assets/231750/5612491/a7541f1e-94fb-11e4-81e6-54814187dee9.png)
+![mpsqas_client_login](https://cloud.githubusercontent.com/assets/231750/5619552/243941f6-9549-11e4-9cdc-cf4e0ae184b2.PNG)
 
 2.Click “Problems” -> “Main Individual Problem Room”, then click “Create Problem” button.
  
-![create_problem](https://cloud.githubusercontent.com/assets/231750/5612489/a73115be-94fb-11e4-85de-f2c89460721b.png)
+![create_problem](https://cloud.githubusercontent.com/assets/231750/5619549/24135626-9549-11e4-804c-4b6607fb8bb8.PNG)
 
 3.Input
 * “Class Name” as “TestProblem”
@@ -17,27 +17,27 @@
 
 “Division 2” and “Easy” Then click “Submit” button.
  
-![submit_new_problem](https://cloud.githubusercontent.com/assets/231750/5612490/a733bd0a-94fb-11e4-891a-d45d80d45849.png)
+![submit_new_problem](https://cloud.githubusercontent.com/assets/231750/5619558/246ee1e4-9549-11e4-9547-f8a59d43a5ce.PNG)
 
 4.Click “Problems” -> “Main Individual Problem Room”, then “Select the TestProblem”, Click “View Problem” button 
  
-![view_problem](https://cloud.githubusercontent.com/assets/231750/5612492/a75b00d6-94fb-11e4-811b-ce1076a510eb.png)
+![view_problem](https://cloud.githubusercontent.com/assets/231750/5619563/24a3f5e6-9549-11e4-90a6-1c674f0170b1.PNG)
 
 5.The definition is almost ready, just select problem type with “Simple Math”
  
-![problem_type](https://cloud.githubusercontent.com/assets/231750/5612487/a71d0efc-94fb-11e4-8eea-aeb96bd94d7e.png)
+![problem_type](https://cloud.githubusercontent.com/assets/231750/5619556/246e5cba-9549-11e4-970c-a3a874e58956.PNG)
 
 6.Now we need to edit the Introduction, Notes, Constraints,  you can following the snapshots or fill anything you like
  
-![introduction](https://cloud.githubusercontent.com/assets/231750/5612488/a71e2fee-94fb-11e4-9dc6-19562692aa95.png)
+![introduction](https://cloud.githubusercontent.com/assets/231750/5619551/2438f5de-9549-11e4-9f0b-01786ebf350a.PNG)
 
-![constraints](https://cloud.githubusercontent.com/assets/231750/5612486/a71c4a58-94fb-11e4-9882-5882ef7f39da.png)
+![constraints](https://cloud.githubusercontent.com/assets/231750/5619548/23e61d0a-9549-11e4-8b15-7db724c7a9f9.PNG)
 
 Click the “Save Statement” in the right part of panel
 
 7.Click the “Statement Preview”, and click “Generate Preview”, you can see the following problem statement
  
-![generate_preview](https://cloud.githubusercontent.com/assets/231750/5612485/a704c4c8-94fb-11e4-94eb-8185aa22db19.png)
+![generate_preview](https://cloud.githubusercontent.com/assets/231750/5619554/243da976-9549-11e4-909e-8a7d2cdc93e9.PNG)
 
 Don’t forget to submit the problem again
 ## Publish the problem
@@ -45,11 +45,11 @@ Don’t forget to submit the problem again
 
 2.Click “Admin” -> “Pending Single Problems”, then select the problem and Click “View Problem”
 
- ![view_problem_1](https://cloud.githubusercontent.com/assets/231750/5612484/a703dcde-94fb-11e4-8041-2c1e3fce1d80.png)
+![view_problem_1](https://cloud.githubusercontent.com/assets/231750/5619560/2471f41a-9549-11e4-825b-464d3a0dab29.PNG)
 
 3.Click “Admin” tab, and select Status to “Final Testing”, then select user “lightspeed” and click “Add” to assign him as a tester, and then click “Save Changes”
 
- ![final_testing](https://cloud.githubusercontent.com/assets/231750/5612483/a7018768-94fb-11e4-8085-ce6b0b1aa985.png)
+![final_testing](https://cloud.githubusercontent.com/assets/231750/5619553/243d0598-9549-11e4-8785-4599fec2173d.PNG)
 
 ## Create problem solution
 1.Logout and Login as “sandking/password”.
@@ -68,17 +68,18 @@ Don’t forget to submit the problem again
 	    }
 	}
  
-![problem_solution](https://cloud.githubusercontent.com/assets/231750/5612480/a6e28a52-94fb-11e4-9daf-735539931c98.png)
+![problem_solution](https://cloud.githubusercontent.com/assets/231750/5619557/246ebd86-9549-11e4-90da-56ddd626709f.PNG)
 
 3.Go to “Test Data” tab, add at least 5 test cases, make 2 of them as an example, click “Submit” make sure the problem can be submitted successfully.
  
-![test_data](https://cloud.githubusercontent.com/assets/231750/5612482/a6e61d52-94fb-11e4-84e4-d549fa3fd624.png)
+![test_data](https://cloud.githubusercontent.com/assets/231750/5619559/24704840-9549-11e4-8c9b-a79348d16562.PNG)
 
 ## Test Java in mpsqas client
 1.Logout and Login as “lightspeed/password”.
+
 2.Click “Problems” -> “Main Individual Problem Room”, then click “View Problem” button 
  
-![view_problem_java](https://cloud.githubusercontent.com/assets/231750/5612481/a6e57780-94fb-11e4-8383-b48d15b3ab6b.png)
+![view_problem_java](https://cloud.githubusercontent.com/assets/231750/5619562/24a3698c-9549-11e4-905e-d0f06b5838f8.PNG)
 
 3.Go to “Solution” tab, Select language with “Java”, paste following code and click “Compile”
  
@@ -97,15 +98,15 @@ Don’t forget to submit the problem again
             }
     }
 
-![problem_solution_java](https://cloud.githubusercontent.com/assets/231750/5612478/a6d25ab0-94fb-11e4-8ba2-89f214193b83.png)
+![problem_solution_java](https://cloud.githubusercontent.com/assets/231750/5619555/243f2ad0-9549-11e4-8052-2f4c5d84d066.PNG)
 
 4.Go to “Test Data” tab, and select one example test data, click “Test”
  
-![test_data_java](https://cloud.githubusercontent.com/assets/231750/5612479/a6d26d0c-94fb-11e4-8902-ce409be3c1ed.png)
+![test_data_java](https://cloud.githubusercontent.com/assets/231750/5619561/24732682-9549-11e4-8005-7b7bdab10160.PNG)
 
 5.You can reduce the values of “execution time limit” or “memory limit” as user “sandking/password”, and click “Save Statement”, you can first set Time limit = 1 Memory limit = default, and then Time limit = default and Memory limit = 12
  
-![definition_change_java](https://cloud.githubusercontent.com/assets/231750/5612477/a6d062dc-94fb-11e4-8513-c86e431dd060.png)
+![definition_change_java](https://cloud.githubusercontent.com/assets/231750/5619550/2438972e-9549-11e4-8c7c-567a5de80411.PNG)
 
 6.We can see the result of Time limit with 1 millsecond
  
