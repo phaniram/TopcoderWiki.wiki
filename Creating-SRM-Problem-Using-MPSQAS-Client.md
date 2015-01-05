@@ -53,7 +53,20 @@ Don’t forget to submit the problem again
 
 ## Create problem solution
 1.Logout and Login as “sandking/password”.
-2.View the problem as 5.1 do, go to “Solution” tab, and paste “test_files/TestProblem.java” to the text area and click “compile”
+
+2.View the same problem, go to “Solution” tab, and paste following code to the text area and click “compile”
+
+	public class TestProb {
+	    public String checkData(int A, int B) {
+	        if (A < 1 || A > 100) return "A must be between 1 and 100, inclusive.";
+	        if (B < 1 || B > 100) return "B must be between 1 and 100, inclusive.";
+	        return "";
+	    }
+
+	    public int sum(int A, int B) {
+	        return A + B;
+	    }
+	}
  
 ![problem_solution](https://cloud.githubusercontent.com/assets/231750/5612480/a6e28a52-94fb-11e4-9daf-735539931c98.png)
 
@@ -67,8 +80,23 @@ Don’t forget to submit the problem again
  
 ![view_problem_java](https://cloud.githubusercontent.com/assets/231750/5612481/a6e57780-94fb-11e4-8383-b48d15b3ab6b.png)
 
-3.Go to “Solution” tab, Select language with “Java”, paste “test_files/SRM_Solution.java” and click “Compile”
+3.Go to “Solution” tab, Select language with “Java”, paste following code and click “Compile”
  
+    public class TestProb {
+        public int sum(int A, int B) {
+        		/*
+        		uncomment to test with time limit and memory limit*/
+        		int size = 3000;
+        		String[][] bb = new String[size][size];
+        		for(int i=0;i<size;i++) 
+        			for(int j=0;j<size;j++) {
+    					bb[i][j] = "bbbbbbbbbbb";
+        		}
+        		
+                return A+B;
+            }
+    }
+
 ![problem_solution_java](https://cloud.githubusercontent.com/assets/231750/5612478/a6d25ab0-94fb-11e4-8ba2-89f214193b83.png)
 
 4.Go to “Test Data” tab, and select one example test data, click “Test”
@@ -88,7 +116,28 @@ Don’t forget to submit the problem again
 ![retest_result_java](https://cloud.githubusercontent.com/assets/231750/5612476/a6ad13cc-94fb-11e4-8050-d6a11b665fcd.png)
 
 ## Test C++ in mpsqas client
-1.Paste “test_files/SRM_Solution.cpp” and click “Compile”, “Test”
+1.Paste following code and click “Compile”, “Test”
+
+    #include <iostream>
+    #include <vector>
+    #include <string>
+    using namespace std;
+
+    const int size = 6000;
+    int bb[size][size];
+    class TestProb {
+        public:
+            int sum(int A, int B) {
+            	/*
+        		uncomment to test with time limit and memory limit*/
+
+        		for(int i=0;i<size;i++) 
+        			for(int j=0;j<size;j++) {
+    					bb[i][j] = i+j;
+        		}
+                return A+B;
+            }
+    };
 2.Please refer to section 5.4 to adjust the Time limit and Memory limit, we can see the result:
 3.See the time limit with 1 millisecond
 
@@ -99,7 +148,7 @@ Don’t forget to submit the problem again
 ![limit_result_cpp](https://cloud.githubusercontent.com/assets/231750/5612475/a6ac52fc-94fb-11e4-92a8-97083b9ab26c.png)
  
 ## Test Python in mpsqas client
-1.Paste  and click “Compile”, “Test”
+1.Paste following code and click “Compile”, “Test”
 
 	class TestProb:
 	    def sum(self, A, B):
