@@ -17,7 +17,7 @@
 
 “Division 2” and “Easy” Then click “Submit” button.
  
-![submit_new_problem](https://cloud.githubusercontent.com/assets/231750/5619558/246ee1e4-9549-11e4-9547-f8a59d43a5ce.PNG)
+![submit_new_problem](https://cloud.githubusercontent.com/assets/231750/5619940/bb475ff8-954c-11e4-850c-1dd49fd8425d.PNG)
 
 4.Click “Problems” -> “Main Individual Problem Room”, then “Select the TestProblem”, Click “View Problem” button 
  
