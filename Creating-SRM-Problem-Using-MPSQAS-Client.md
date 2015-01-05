@@ -1,14 +1,21 @@
 # Create and test problem
 ## Create the SRM Problem
-1.Run clients/ mpsqas-client/mpsqas.bat (or mpsqas.sh). Uncheck “Use SSL”, login as “sandking/password”.
- 
+1.Run mpsqas-client/mpsqas.bat (or mpsqas.sh). Uncheck “Use SSL”, login as **_sandking/password_**
+
 ![mpsqas_client_login](https://cloud.githubusercontent.com/assets/231750/5612491/a7541f1e-94fb-11e4-81e6-54814187dee9.png)
 
 2.Click “Problems” -> “Main Individual Problem Room”, then click “Create Problem” button.
  
 ![create_problem](https://cloud.githubusercontent.com/assets/231750/5612489/a73115be-94fb-11e4-85de-f2c89460721b.png)
 
-3.Input “Class Name” as “TestProblem”, “Method Name” as “sum”, “Parameters” as “int A, int B”, “Returns” as “int”, “Round Type” as “Individual Problem Round”. “Division 2” and “Easy” Then click “Submit” button.
+3.Input
+* “Class Name” as “TestProblem”
+* “Method Name” as “sum”
+* “Parameters” as “int A, int B”
+* “Returns” as “int”
+* “Round Type” as “Individual Problem Round”
+
+“Division 2” and “Easy” Then click “Submit” button.
  
 ![submit_new_problem](https://cloud.githubusercontent.com/assets/231750/5612490/a733bd0a-94fb-11e4-891a-d45d80d45849.png)
 
@@ -92,14 +99,49 @@ Don’t forget to submit the problem again
 ![limit_result_cpp](https://cloud.githubusercontent.com/assets/231750/5612475/a6ac52fc-94fb-11e4-92a8-97083b9ab26c.png)
  
 ## Test Python in mpsqas client
-1.Paste “test_files/SRM_Solution.py” and click “Compile”, “Test”
+1.Paste  and click “Compile”, “Test”
+
+	class TestProb:
+	    def sum(self, A, B):
+	        a=[] 
+	        for i in range(3000): 
+	            a.append([]) 
+	            for j in range(3000): 
+	                a[i].append("aaaaaa") 
+	        return A+B
+
 2.See the time limit with 1 millisecond, the snapshot is same with C++, so I will not repeat here again.
 3.See the memory limit with 12MB
  
 ![limits_python](https://cloud.githubusercontent.com/assets/231750/5612472/a6a1d5de-94fb-11e4-843b-3d9f98567a35.png)
 
 ## Test CSharp in mpsqas client
-1.Paste “test_files/SRM_Solution.cs” and click “Compile”, “Test”
+1.Paste following CSharp code and click “Compile”, “Test”
+
+    using System;
+    class TestProb
+    {
+        public int sum(int A, int B) {
+        	int[,] bb = new int[7000, 7000];
+        	for (int i=0;i<7000;i++)
+            {
+                for (int j=0;j<7000;j++)
+                {
+                    bb[i,j] = i+j;
+                }
+                for (int j=0;j<7000;j++)
+                {
+                    bb[i,j] = i*j;
+                }
+                for (int j=0;j<7000;j++)
+                {
+                    bb[i,j] = i-j;
+                }
+            }
+        	return A+B;
+        }
+    }
+
 2.See the Time limit with 1 millisecond
 
  ![limits_csharp](https://cloud.githubusercontent.com/assets/231750/5612471/a69d9e88-94fb-11e4-9685-bfbcb67f4ad8.png)
@@ -109,6 +151,30 @@ Don’t forget to submit the problem again
 ![limits_oom_csharp](https://cloud.githubusercontent.com/assets/231750/5612473/a6a1c7d8-94fb-11e4-91fe-76547d0d6c55.png)
 
 ## Test VB.net in mpsqas client
-1.Paste “test_files/SRM_Solution.vb” and click “Compile”, “Test”
+1.Paste following vb code and click “Compile”, “Test”
+
+	Class TestProb
+	    Public Function sum(ByVal A As Integer, ByVal B As Integer) As Integer
+	    	Dim bb(7000, 7000) As Integer
+	    	For i As Integer = 1 To 7000
+			    For j As Integer = 1 To 7000
+			    	bb(i,j) = i + j
+			    Next
+			Next
+
+			For i As Integer = 1 To 7000
+			    For j As Integer = 1 To 7000
+			    	bb(i,j) = i * j
+			    Next
+			Next
+
+			For i As Integer = 1 To 7000
+			    For j As Integer = 1 To 7000
+			    	bb(i,j) = i - j
+			    Next
+			Next
+			Return A + B
+	    End Function
+	End Class
 
 2.The output is same as csharp, so I will not duplicate here.
