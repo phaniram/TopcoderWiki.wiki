@@ -1,100 +1,72 @@
-## Create SRM Contest and test it
+Create SRM Contest Using Admin Tool
+================
+This is a guide to teach you how to create SRM Contests using `Admin Tool`. 
 
-### a. Load the round contest
+## Creating a contest
+1. Run `admin.bat` for Windows or `admin.sh` for Others. Uncheck `Use SSL`, login as **_heffan/password_**.
 
-1.Run clients/ admin-client/admin.bat (or admin.sh). Uncheck “Use SSL”, login as “heffan/password”.
+   ![admin_client_login](https://cloud.githubusercontent.com/assets/231750/5631206/c10d30f4-95ea-11e4-945a-76859d378b38.PNG)
 
-![admin_client_login](https://cloud.githubusercontent.com/assets/231750/5611719/ea1ba8f0-94ef-11e4-994c-1546d5964a03.png)
+2. Click `"Actions" -> "Contest Management..."` in the menu.Then click `Add` button. 
 
-2.Go to “Actions”, click “Contest Management”
+   ![action_contest_mgmnt](https://cloud.githubusercontent.com/assets/231750/5631203/c0a8ef2c-95ea-11e4-959f-51ca7ecba5f7.PNG)
 
-![action_contest_mgmnt](https://cloud.githubusercontent.com/assets/231750/5611718/ea129152-94ef-11e4-9b87-d3d450f0796b.png) 
-
-3.Add a contest, fill the contest name with “Test Contest”, set the End Date two days after, click “Apply”
+3. Enter any name on the `Name` field. Then click `Apply`.
  
-![add_contest](https://cloud.githubusercontent.com/assets/231750/5611717/e9ffd62a-94ef-11e4-8504-8020d928f6c0.png)
+   ![add_contest](https://cloud.githubusercontent.com/assets/231750/5631204/c0e82606-95ea-11e4-885b-6633db2ed618.PNG)
 
-4.Now we can see the “Rounds” button is enabled, so click and add a round, Fill Name, Short Name with anything, for example, “Test Round”, Select Type as “Single Round Match”.
-Unless this is specifically necessary for your test, you can leave, Registration Limit and Invitational at default values “1024” and “No”, click “Apply”
+4. The `Rounds` button will then be enabled, click it to open the `Round Selection` window.  
+   Click `Add` and another window will open.  
+   On the new window fill the `Name` and `Short Name` fields.  
+   Change the `Type` to `Single Round Match`.  
+   Unless this is specifically necessary for your test, you can leave, Registration Limit and Invitational at default values `1024` and `No`, and click `Apply`
+
+   ![add_round](https://cloud.githubusercontent.com/assets/231750/5631205/c10a5b7c-95ea-11e4-8055-acaf2fbe5b57.PNG)
+
+5. The other buttons will now be enabled. Click the `Segments` button. On `Round Segments` window:
+
+ 1. Change `Registration Start` date and `Coding Start` date.
+ 2. Set the time for each date.
+ 3. Change `Registration Length` and `Coding Length`.
+ 4. Change `Intermission Length` and `Challenge Length`.
+ 5. Click `OK` button.
+
+ You can adjust the above values according to your situation
  
-![add_round](https://cloud.githubusercontent.com/assets/231750/5611713/e9ecf906-94ef-11e4-9da4-7d18c7abb5bd.png)
+   ![round_segments](https://cloud.githubusercontent.com/assets/231750/5631211/c141bf2c-95ea-11e4-8c26-f1969446f8e5.PNG)
 
-5.Set the Segments as following, now we must set the value properly:
+6. Click the `Problems` button, on the `Round Problem Frame` window:
 
-* Registration Start = {current_time} + 5 minutes
-* Registration Length = 5
-* Coding Start = {current_time} +15 minutes
-* Coding Length = 15 minutes
-* Intermission Length = 1 minutes
-* Challenge Length = 5 minutes
+ 1. Select the problem we created before and click the `Assign` button.
+ 2. Select the `Division`.  
+   ![round_problem_set_division](https://cloud.githubusercontent.com/assets/231750/5631210/c11fe5fa-95ea-11e4-8de1-af03818db7c0.PNG)
 
-You can adjust the above three a bit longer according to your situation
+7. Double click on the assigned problem, another window will open, Change the `Difficulty` and `Points`.
 
-Click “OK”
+   ![problem_components_change_diff_pnts](https://cloud.githubusercontent.com/assets/231750/5631207/c10f28fa-95ea-11e4-93be-9f0f8affd0cb.PNG)
+
+8. Click `Languages`, Choose `Select Languages` and check all Languages:
  
-![round_segments](https://cloud.githubusercontent.com/assets/231750/5611714/e9eeab48-94ef-11e4-8190-d2bec18cd774.png)
+   ![round_select_languages](https://cloud.githubusercontent.com/assets/231750/5631212/c14218aa-95ea-11e4-9cc5-c3f66ac86094.PNG)
 
-6.Select the problem we created before, click “Assign”, then set the Division with “Division II”
+9. Now press `Room assignment algorithm`, click `OK` to set room assign algorithm.
  
-![assign](https://cloud.githubusercontent.com/assets/231750/5611716/e9f63e6c-94ef-11e4-8be1-c6c8ff7fd80b.png)
+   ![round_room_assignment](https://cloud.githubusercontent.com/assets/231750/5631213/c143a8a0-95ea-11e4-8f44-6c5952f44a1a.PNG)
 
-7.Double click the assigned problem and set the point to 250, Difficulty with “Level One”, click “OK”,”OK”
+   Other settings (`Survey`, `Questions`, `Languages`, `Event`) can be left untouched, unless you specifically need them for your test match.
 
-![problem_components](https://cloud.githubusercontent.com/assets/231750/5611715/e9effcc8-94ef-11e4-97fc-a132a17cbd82.png)
+   Click `OK` on all the open windows, then close everything until you go back to the Main Window of the app.
 
-8.Click “Languages”, Choose “Select Languages” and check all Languages:
- 
-![languages](https://cloud.githubusercontent.com/assets/231750/5611712/e9e1d6a2-94ef-11e4-93fc-ee4b1f95474b.png)
+   Now if you want to adjust the Time Limit or Memory Limit , you must do here before load round contest
 
-9.Now press “Room assignment algorithm”, click “OK” to set room assign algorithm
- 
-![round_room_assignment](https://cloud.githubusercontent.com/assets/231750/5611711/e9be2e82-94ef-11e4-9d3a-a11089d99999.png)
+10. Now use File -> Load Round Access and select the round you just created. Wait for `Change round successful` message. Press `OK`.
 
-Other settings (“Survey”, “Questions”, “Languages”, “Event”) can be left untouched, unless you specifically need them for your test match.
+## Running the contest
 
-Press “OK” once you finished setting up the round. Close all windows (except Admin Tool main window)
+1. Click `"File" -> "Load Round access..."` in the menu.
+2. Select the newly created contest then click `Select`. A message will appear saying `Change round successful`. Press `OK`.
+3. In the main menu, click `"Run contest" -> "Before contest" -> "Set Round Terms..."`. Click `OK`.
 
-Now if you want to adjust the Time Limit or Memory Limit , you must do here before load round contest
+   ![set_round_terms](https://cloud.githubusercontent.com/assets/231750/5631215/c14de824-95ea-11e4-85c6-f108d31744df.PNG)
 
-10.Now use File -> Load Round Access and select the round you just created. Wait for “Change round successful” message. Press “OK”.
-
-11.Use Run contest -> Before contest -> Load round, click Yes
-
-![set_round_terms](https://cloud.githubusercontent.com/assets/231750/5611709/e97d2a9a-94ef-11e4-849b-f225eff42aae.png)
-
-Don’t close the admin client, it’s important
-
-### b. Compile and test in arena client
-
-1.Run clients/ arena-client/arena.bat (or arena.sh).  login as “twight/password”, open another arena client and login as “Hung/password”, it is used for the challenge test.
-
- ![arena_client_login](https://cloud.githubusercontent.com/assets/231750/5611866/4ea38070-94f2-11e4-9640-e25531550170.png)
-
-
-2.If the channel tell us the Registration is now open, we can click “Register”: 
- 
-![contest_register](https://cloud.githubusercontent.com/assets/231750/5611865/4e970b92-94f2-11e4-8c61-8d6301f77d51.png)
-
-![registration_success](https://cloud.githubusercontent.com/assets/231750/5611864/4e9600b2-94f2-11e4-9dbd-ce9bb8777073.png) 
-
-Don’t forget to register contest as user “Hung” too
-
-3.Just wait about several minutes, the coding phase is start, we can open the problem and coding
-  
-![enter_room](https://cloud.githubusercontent.com/assets/231750/5611862/4e93967e-94f2-11e4-80bb-cd9bca17c943.png)
-
-If you have already Enter the room, you will see the following user interface
- 
-![room](https://cloud.githubusercontent.com/assets/231750/5611863/4e93ad30-94f2-11e4-8cc6-2b8eac22f109.png)
-
-4.Check the problem detail
-
-![problem_detail](https://cloud.githubusercontent.com/assets/231750/5611861/4e6814ea-94f2-11e4-95f5-88a76db9a8c7.png)
-
-5.User twight open “250” score problem, paste “test_files/Solution.java”, , Select language with “Java”, click “Compile” and “Test with Example 0”, Test with Example 0:
- 
-![test](https://cloud.githubusercontent.com/assets/231750/5611860/4e3564a0-94f2-11e4-834e-700720f76c9a.png)
-
-You can adjust the Time limit or Memory limit in mpsqas client and see the result.
-
-The Coding Phase, Challenge Phase, and System Test Phase is also the same by checking the code
+4. Use `"Run contest"` -> `"Before contest"` -> `"Load round"`, click Yes
